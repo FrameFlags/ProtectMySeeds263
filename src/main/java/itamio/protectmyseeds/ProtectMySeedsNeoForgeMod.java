@@ -1,6 +1,5 @@
 package itamio.protectmyseeds;
 
-import net.minecraft.world.level.block.FarmBlock;
 import net.neoforged.bus.api.IEventBus;
 import net.neoforged.fml.common.Mod;
 import net.neoforged.neoforge.common.NeoForge;
